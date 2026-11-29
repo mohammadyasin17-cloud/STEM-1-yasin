@@ -1,6 +1,6 @@
 {
-  "name": "Misi Air Jernih",
-  "description": "Media Pembelajaran Interaktif (MPI) STEM IPA SMP Kelas VII tentang investigasi pencemaran air sungai dan perancangan filter air sederhana dari bahan murah.",
+  "name": "Mobil Sport Dikejar Polisi",
+  "description": "Game edukasi balap 3D interaktif untuk menguasai Struktur dan Kebahasaan Teks Prosedur sambil menghindari kejaran polisi.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
